@@ -1,83 +1,32 @@
+![logo](https://github.com/Mousami7/Mousami-Soni/blob/main/Purple%20Modern%20Gaming%20Youtube%20Banner.png)
+<h1 align="center">Hi 👋, I'm Mousami Soni</h1>
+<h3 align="center">AI and Machine Learning Engineer : Leveraging Technology Innovatively</h3>
 
-# Hi, I'm Mousami Soni 👋
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/236119160-976a0405-caa7-470c-9356-16d43402ea0a.gif">
 
-### AI/ML Engineer | Python Backend Developer | Data Engineer
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=mousami7&label=Profile%20views&color=0e75b6&style=flat" alt="mousami7" /> </p>
+- 🔭 "Certified Apache Airflow Professional" expert in developing and managing DAGs for single node and multinode architectures with LocalExecutor and Kubernetes Executor 
 
-Based in Berlin, Germany 🇩🇪
+- 🔭 I built Audio AI pipeline with **Speaker Verification,Speaker Diarization, Transcription & Content Moderation models (Xounds)**
 
-I develop AI-powered applications, scalable backend services, automated
-data pipelines, and intelligent systems using modern AI and software
-engineering technologies.
+- 🌱 I have completed my **Masters in Computer Science from Berlin**
 
-## 🚀 About Me
+- 💬 Ask me about **Python, NumPy, Pandas, SQL, Tableau, Power-BI, Machine learning**
 
-- M.Sc. in Computer Science, IU International University, Berlin
-- Experience building AI/ML pipelines and Python backend applications
-- Working on Agentic AI, RAG, LLMs, NLP and Speech AI
-- Experienced with REST APIs, cloud integration and data engineering
-- Astronomer Certified Apache Airflow Fundamentals
-- Open to full-time engineering opportunities
+- 📫 How to reach me **sonimousami3@gmail.com**
 
-## 💻 Technical Skills
+- ⚡ Fun fact **"Mousami Soni" is that name "Mousami" means "According to season".**
 
-| Domain | Technologies |
-|---|---|
-| Programming | Python, SQL, Bash, JavaScript |
-| Backend Engineering | FastAPI, Django, REST APIs, Pydantic |
-| Generative AI | LangGraph, RAG, LLMs, OpenAI API, Hugging Face |
-| Machine Learning | PyTorch, scikit-learn, XGBoost, CatBoost |
-| Speech AI & NLP | Whisper, SpeechBrain, BERT, Sentence Transformers |
-| MLOps & DevOps | Airflow, MLflow, Docker, Kubernetes, Git, CI/CD |
-| Cloud | AWS S3, EC2, DynamoDB |
-| Databases | PostgreSQL, MySQL, MongoDB, ChromaDB |
-| Testing | pytest, Data Validation, Structured Logging |
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/mousami-soni-12287455/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mousami-soni-12287455/" height="30" width="40" /></a>
+<a href="https://kaggle.com/https://www.kaggle.com/mousamisoni" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/mousamisoni" height="30" width="40" /></a>
+<a href="https://instagram.com/https://www.instagram.com/pretty_mousam/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/pretty_mousam/" height="30" width="40" /></a>
+</p>
 
-## 🛠️ Selected Projects
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
 
-### AI-Powered Insurance Claims Assistant
-Independent Project
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mousami7&show_icons=true&locale=en&layout=compact" alt="mousami7" /></p>
 
-- Developed Python backend services and REST APIs.
-- Integrated audio transcription and RAG workflows.
-- Implemented vector storage and semantic retrieval.
-- Built a LangGraph-based AI agent.
-- Implemented evidence validation and automated testing.
-
-**Stack:** Python, FastAPI, LangGraph, Whisper,
-ChromaDB, GPT-4o-mini, pytest
-
-### Audio AI Moderation Platform — Xounds
-
-Professional Project
-
-- Developed speaker verification, diarization and transcription pipelines.
-- Built scalable inference services with FastAPI and AWS.
-- Orchestrated workflows using Apache Airflow.
-- Reduced debugging effort by approximately 40%.
-
-**Stack:** Python, PyTorch, SpeechBrain, Whisper,
-FastAPI, AWS, Docker, Apache Airflow
-
-### Event Intelligence Data Pipeline — Ceamless Events
-
-Professional Project
-
-- Developed automated data processing pipelines.
-- Reduced manual data processing by over 80%.
-- Implemented data validation and SQL-based analytics.
-- Reduced report generation time by approximately 40%.
-
-**Stack:** Python, PostgreSQL, Pandas, SQL, Apache Airflow
-
-## 🎓 Education & Certification
-
-- M.Sc. Computer Science — IU International University, Berlin
-- B.E. Electronics & Communication Engineering
-- Astronomer Apache Airflow 2 Fundamentals Certification
-
-## 🌐 Connect With Me
-
-- [Portfolio](https://mousami7.github.io/mousami-portfolio/)
-- [LinkedIn](https://www.linkedin.com/in/mousami7/)
-- [Kaggle](https://www.kaggle.com/mousamisoni)
-
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mousami7&show_icons=true&locale=en" alt="mousami7" /></p>
